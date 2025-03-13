@@ -13,4 +13,4 @@ Welcome to the official wiki for Jarvis – Marvel Rivals AI Assistant. This wik
   - [[Directory Structure]]
   - [[Adding New Languages]]
 - [[Common Installation Issues]]
-- [CHANGELOG.md](CHANGELOG.md)
+- [CHANGELOG.MD](CHANGELOG.MD)

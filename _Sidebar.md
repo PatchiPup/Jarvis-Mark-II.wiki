@@ -11,4 +11,4 @@
   - [[Directory Structure]]
   - [[Adding New Languages]]
 - [[Common Installation Issues]]
-- [CHANGELOG.md](CHANGELOG.md)
+- [CHANGELOG.MD](CHANGELOG.MD)
