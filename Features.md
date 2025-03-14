@@ -1,5 +1,8 @@
 # Features
 
+- **Macros:**  
+  Users can request to have Jarvis create Macros that can run a set sequence of commands upon request.
+
 - **Voice Recognition & TTS:**  
   Press and hold the **T** key to activate your microphone; responses are spoken via text-to-speech.
 

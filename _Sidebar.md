@@ -10,5 +10,10 @@
   - [[How It Works]]
   - [[Directory Structure]]
   - [[Adding New Languages]]
+- [Macros]
+  - [[Manually Creating Macros]]
+- [Personalities]
+  - [[Creating a Personality]]
+  - [[Personality Credits]]
 - [[Common Installation Issues]]
 - [CHANGELOG.MD](CHANGELOG.MD)
