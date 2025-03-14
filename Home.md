@@ -5,12 +5,19 @@ Welcome to the official wiki for Jarvis – Marvel Rivals AI Assistant. This wik
 ## Table of Contents
 - [[Overview]]
 - [[Features]]
+- [[Commands]]
 - [[Installation Guides]]
   - [[Mark 2.1+ Installation]]
   - [Mark 2.0 Installation Google Doc](https://docs.google.com/document/d/1STOtrWikkjOU_NCjUmY4COfTySb01chrkCE3kcUkTGU/edit?usp=sharing)
+- [[Spotify Module Set Up]]
 - [[Locales]]
   - [[How It Works]]
   - [[Directory Structure]]
   - [[Adding New Languages]]
+- [[Macros]]
+  - [[Manually Creating Macros]]
+- [[Personalities]]
+  - [[Creating a Personality]]
+  - [[Personality Credits]]
 - [[Common Installation Issues]]
 - [CHANGELOG.MD](CHANGELOG.MD)
