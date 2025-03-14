@@ -7,16 +7,16 @@
   `mcm("<command1>; <command2>; ...; <commandN> save as <macro name>")`
 - **User Command:**  
   “Create a macro that does [first action], then [second action], … and name it '<macro name>'.”
-- **Example:**  
-  `mcm("prs(shift); dly(3); fre(5) save as flying shoot")`
+- **User Example:**  
+  `Create a new macro to initiate flight for 3 seconds, then stop flying, wait 1 second, fire 5 shots, and save it as fly and shoot.`
 
 ### Run a Macro
 - **Token Command:**  
   `mcr(<macro name>)`
 - **User Command:**  
   “Run the macro named '<macro name>'.”
-- **Example:**  
-  `mcr(flying shoot)`
+- **User Example:**  
+  `Run the fly and shoot macro`
 
 ---
 
@@ -26,7 +26,7 @@
 - **Token Command:**  
   `prs(q)`
 - **User Command:**  
-  “Use the maximum pulse” or “Nuke the target.”
+  “Use the maximum pulse” or “Use nuke.”
 
 ### Power Up
 - **Token Command:**  
@@ -176,7 +176,7 @@
 
 ---
 
-## 4. Replay and Recording Commands
+## 4. OBS Replay and Recording Commands
 
 ### Save or Clip Replay
 - **Token Command:**  
