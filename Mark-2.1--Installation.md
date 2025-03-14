@@ -1,6 +1,10 @@
 # Mark 2.1+ Installation
 
-Follow these steps to install Jarvis Mark 2.1+:
+## Mark 2.1 Installation Video Guide
+
+[https://www.youtube.com/watch?v=AaZ1x0DO-ZE](https://www.youtube.com/watch?v=AaZ1x0DO-ZE)
+
+## Mark 2.1 Installation Text Guide
 
 1. **Download the Repository:**
    - **With Git:**
