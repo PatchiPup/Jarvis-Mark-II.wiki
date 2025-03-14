@@ -74,7 +74,7 @@
 - **User Command:**  
   “Change my personality to [personality].”
 - **Note:**  
-  Use one of the available personalities.
+  Use one of the available personalities, you can ask Jarvis "What are the available personalities" to get a list.
 
 ### Send a Team Chat Message
 - **Token Command:**  
