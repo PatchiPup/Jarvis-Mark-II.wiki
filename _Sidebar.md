@@ -17,4 +17,4 @@
   - [[Creating a Personality]]
   - [[Personality Credits]]
 - [[Common Installation Issues]]
-- [CHANGELOG.MD](CHANGELOG.MD)
+- [CHANGELOG.MD](https://github.com/PatchiPup/Jarvis-Mark-II/blob/main/CHANGELOG.MD)

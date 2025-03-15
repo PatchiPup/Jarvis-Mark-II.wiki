@@ -20,4 +20,4 @@ Welcome to the official wiki for Jarvis – Marvel Rivals AI Assistant. This wik
   - [[Creating a Personality]]
   - [[Personality Credits]]
 - [[Common Installation Issues]]
-- [CHANGELOG.MD](CHANGELOG.MD)
+- [CHANGELOG.MD](https://github.com/PatchiPup/Jarvis-Mark-II/blob/main/CHANGELOG.MD)
